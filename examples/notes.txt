@@ -1,0 +1,1 @@
+release notes v1.2.0
